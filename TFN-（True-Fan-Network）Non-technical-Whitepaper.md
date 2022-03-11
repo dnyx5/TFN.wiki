@@ -2,6 +2,10 @@ TFN's mission:
 
 Bring true fans closer to their favourite athletes and clubs using blockchain technology,
 providing more value and engagement to fans and new revenues for clubs.
+***
+
+
+The Problem
 
 
 Millions of enthusiastic fans, the essential assets of sports clubs, normally contribute over 1/3 of a sport club’s income by paying for their membership fees, the matchday tickets, merchandises and others.
@@ -36,10 +40,56 @@ The club fails to monetize its world-leading number of followers, generating the
 
 <img width="458" alt="Screen Shot 2022-03-11 at 11 37 33 PM" src="https://user-images.githubusercontent.com/101412094/157898895-a54d7e74-d8c2-4d12-b499-418b02ec9c00.png">
 
+***
+
+The Solution
+
 Without healthy revenue streams, the football club can not sustain. As the evolution of blockchain technology, here comes the solution:
 
 For a club like Barcelona, if instead of charging 140,000 members €189 each and generating €26.6m annually, they can get close to monetizing their 260 million social media followers by getting close to the leading European clubs’ commercial revenue of €4 per follower, this would enable to generate over €1bn of commercial revenue, more than triple current levels.
 Democratizing access to fans and loyalty rewards through blockchain technology can unlock substantial revenue.
 
 New revenue lines including NFT sales/NFT ticketing sales, Metaverse services and commercials (VR/AR match, training, tours), Decentralized Membership or DID (Decentralized Identity) and GameFi opportunities on top of the traditional revenue lines which includes: membership, ticketing, merchandise, hospitality etc.
+***
+
+What Role Does TFN Play in This?
+
+TFN acts as a middleware to capture real behaviours, disintermediating the industry by allowing direct commercial interactions. 
+<img width="442" alt="Screen Shot 2022-03-12 at 12 01 12 AM" src="https://user-images.githubusercontent.com/101412094/157903192-d23088e5-0aac-4b30-9002-4d4f30d6f2bc.png">
+
+We also need to enable decentralized/cryptonized fan ID/membership to make it work
+
+<img width="354" alt="Screen Shot 2022-03-12 at 12 04 30 AM" src="https://user-images.githubusercontent.com/101412094/157903807-7de7cfc8-cbe3-4edf-9f62-c4c504211db5.png">
+
+***
+
+
+Roadmap
+
+Stage 1 - Q1 & Q2 2022
+Sports dedicated NFT Marketplace (currently named SuperDome) development and launch 
+
+<img width="257" alt="Screen Shot 2022-03-12 at 12 10 47 AM" src="https://user-images.githubusercontent.com/101412094/157904903-fcbb8e16-2c39-493f-a33f-d7d8606fc07c.png">
+
+Each community can vote to have access to SuperDome, which provides super power to do more things for larger audience than one satellite community can do for their members, e.g. Live VR steaming performance.
+
+![image](https://user-images.githubusercontent.com/101412094/157905287-2db871e5-60f9-4c33-b0f7-64b0b669a441.png)
+(SuperDome Draft Drawing)
+
+Stage 2 - Q3 & Q4 2022
+SuperDome in metaverse and hosting virtual events and performances
+
+![image](https://user-images.githubusercontent.com/101412094/157906296-c6a59f18-ca36-4da9-9eb9-20f267800fbe.png)
+Interactive Stadium
+
+
+![image](https://user-images.githubusercontent.com/101412094/157906162-8b3cffcc-ed1e-43a6-8ece-f91a426887a7.png)
+Watching VR training with fan-defined angle
+
+Stage 3 - Q1 2023
+Bring crypto powered experiences
+to fans of professional clubs, where fans can own piece of the virtual stadium, interactive with their favorite player's digital representative, accumulate and redeem royalty into money-cannot-buy experiences, using cryptocurrencies/NFTs among different sports clubs(football, basketball, racing, esports and so on), with one ID. 
+
+
+
 
