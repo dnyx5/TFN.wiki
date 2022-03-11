@@ -55,6 +55,7 @@ New revenue lines including NFT sales/NFT ticketing sales, Metaverse services an
 What Role Does TFN Play in This?
 
 TFN acts as a middleware to capture real behaviours, disintermediating the industry by allowing direct commercial interactions. 
+
 <img width="442" alt="Screen Shot 2022-03-12 at 12 01 12 AM" src="https://user-images.githubusercontent.com/101412094/157903192-d23088e5-0aac-4b30-9002-4d4f30d6f2bc.png">
 
 We also need to enable decentralized/cryptonized fan ID/membership to make it work
